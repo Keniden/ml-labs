@@ -1,0 +1,17 @@
+# Python
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+/.jupyter/
+.ipynb_checkpoints/
+
+# Generated experiment output
+/results/
+
+# Local settings and OS files
+.env
+.DS_Store
+Thumbs.db

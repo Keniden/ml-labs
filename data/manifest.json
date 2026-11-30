@@ -1,0 +1,10 @@
+{
+  "dry_bean": {
+    "url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+    "sha256": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f"
+  },
+  "auto_mpg": {
+    "url": "https://archive.ics.uci.edu/static/public/9/auto+mpg.zip",
+    "sha256": "5fc1507522b73b8050d3aa45df51eefe1b666ae5f428a5f1347b6483339f1003"
+  }
+}
